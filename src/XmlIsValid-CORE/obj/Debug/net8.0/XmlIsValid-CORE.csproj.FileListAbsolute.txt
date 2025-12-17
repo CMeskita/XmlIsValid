@@ -1,0 +1,12 @@
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\bin\Debug\net8.0\XmlIsValid-CORE.deps.json
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\bin\Debug\net8.0\XmlIsValid-CORE.dll
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\bin\Debug\net8.0\XmlIsValid-CORE.pdb
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\XmlIsValid-CORE.csproj.AssemblyReference.cache
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\XmlIsValid-CORE.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\XmlIsValid-CORE.AssemblyInfoInputs.cache
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\XmlIsValid-CORE.AssemblyInfo.cs
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\XmlIsValid-CORE.csproj.CoreCompileInputs.cache
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\XmlIsValid-CORE.dll
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\refint\XmlIsValid-CORE.dll
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\XmlIsValid-CORE.pdb
+D:\DotNet\XmlIsValide\src\XmlIsValid-CORE\obj\Debug\net8.0\ref\XmlIsValid-CORE.dll

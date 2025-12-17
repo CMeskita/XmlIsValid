@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid -API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9969B2E9-C7AC-4662-B56A-22F0771666E9}|..\\XmlIsValid-CORE\\XmlIsValid-CORE.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-core\\handler\\commands\\xsdcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41CE6B83-12C7-4F10-B035-E825C27848D8}|XmlIsValid -API.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid -api\\controllers\\validxmlcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41CE6B83-12C7-4F10-B035-E825C27848D8}|XmlIsValid -API.csproj|solutionrelative:controllers\\validxmlcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9969B2E9-C7AC-4662-B56A-22F0771666E9}|..\\XmlIsValid-CORE\\XmlIsValid-CORE.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-core\\handler\\responses\\response.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{41CE6B83-12C7-4F10-B035-E825C27848D8}|XmlIsValid -API.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid -api\\middlerware\\featuredependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{41CE6B83-12C7-4F10-B035-E825C27848D8}|XmlIsValid -API.csproj|solutionrelative:middlerware\\featuredependency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9969B2E9-C7AC-4662-B56A-22F0771666E9}|..\\XmlIsValid-CORE\\XmlIsValid-CORE.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-core\\handler\\features\\xsdvalid\\validxmlnfehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C08998-1783-4C58-BEEC-FD64D4743B5E}|..\\XmlIsValid-INFRA\\XmlIsValid-INFRA.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-infra\\contextdbs\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9969B2E9-C7AC-4662-B56A-22F0771666E9}|..\\XmlIsValid-CORE\\XmlIsValid-CORE.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-core\\utilities\\validationfunction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9969B2E9-C7AC-4662-B56A-22F0771666E9}|..\\XmlIsValid-CORE\\XmlIsValid-CORE.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-core\\handler\\features\\xsdvalid\\savexsdhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{39C08998-1783-4C58-BEEC-FD64D4743B5E}|..\\XmlIsValid-INFRA\\XmlIsValid-INFRA.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-infra\\repositoires\\xmlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9969B2E9-C7AC-4662-B56A-22F0771666E9}|..\\XmlIsValid-CORE\\XmlIsValid-CORE.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-core\\domain\\interfaces\\ixmlrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9969B2E9-C7AC-4662-B56A-22F0771666E9}|..\\XmlIsValid-CORE\\XmlIsValid-CORE.csproj|d:\\dotnet\\xmlisvalide\\src\\xmlisvalid-core\\handler\\features\\xsdvalid\\deletexsdhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Context.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-INFRA\\ContextDbs\\Context.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-INFRA\\ContextDbs\\Context.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-INFRA\\ContextDbs\\Context.cs",
+              "RelativeToolTip": "..\\XmlIsValid-INFRA\\ContextDbs\\Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:17:38.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ValidationFunction.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Utilities\\ValidationFunction.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-CORE\\Utilities\\ValidationFunction.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Utilities\\ValidationFunction.cs",
+              "RelativeToolTip": "..\\XmlIsValid-CORE\\Utilities\\ValidationFunction.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAqwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T01:04:25.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ValidXmlNfeHandler.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\ValidXmlNfeHandler.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\ValidXmlNfeHandler.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\ValidXmlNfeHandler.cs",
+              "RelativeToolTip": "..\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\ValidXmlNfeHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T21:59:47.529Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FeatureDependency.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid -API\\Middlerware\\FeatureDependency.cs",
+              "RelativeDocumentMoniker": "Middlerware\\FeatureDependency.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid -API\\Middlerware\\FeatureDependency.cs",
+              "RelativeToolTip": "Middlerware\\FeatureDependency.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:02:02.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Response.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Responses\\Response.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-CORE\\Handler\\Responses\\Response.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Responses\\Response.cs",
+              "RelativeToolTip": "..\\XmlIsValid-CORE\\Handler\\Responses\\Response.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:41:34.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ValidXmlController.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid -API\\Controllers\\ValidXmlController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ValidXmlController.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid -API\\Controllers\\ValidXmlController.cs",
+              "RelativeToolTip": "Controllers\\ValidXmlController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAcwD8AAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:36:55.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XsdCommand.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Commands\\XsdCommand.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-CORE\\Handler\\Commands\\XsdCommand.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Commands\\XsdCommand.cs",
+              "RelativeToolTip": "..\\XmlIsValid-CORE\\Handler\\Commands\\XsdCommand.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBcAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:47:23.47Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SaveXsdHandler.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\SaveXsdHandler.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\SaveXsdHandler.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\SaveXsdHandler.cs",
+              "RelativeToolTip": "..\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\SaveXsdHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T20:57:50.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IXmlRepository.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Domain\\Interfaces\\IXmlRepository.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-CORE\\Domain\\Interfaces\\IXmlRepository.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Domain\\Interfaces\\IXmlRepository.cs",
+              "RelativeToolTip": "..\\XmlIsValid-CORE\\Domain\\Interfaces\\IXmlRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:11:04.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "XmlRepository.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-INFRA\\Repositoires\\XmlRepository.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-INFRA\\Repositoires\\XmlRepository.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-INFRA\\Repositoires\\XmlRepository.cs",
+              "RelativeToolTip": "..\\XmlIsValid-INFRA\\Repositoires\\XmlRepository.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T22:07:50.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DeleteXsdHandler.cs",
+              "DocumentMoniker": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\DeleteXsdHandler.cs",
+              "RelativeDocumentMoniker": "..\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\DeleteXsdHandler.cs",
+              "ToolTip": "D:\\DotNet\\XmlIsValide\\src\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\DeleteXsdHandler.cs",
+              "RelativeToolTip": "..\\XmlIsValid-CORE\\Handler\\Features\\XsdValid\\DeleteXsdHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T21:59:53.92Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

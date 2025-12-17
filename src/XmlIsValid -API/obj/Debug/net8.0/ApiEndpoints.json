@@ -1,0 +1,44 @@
+[
+  {
+    "ContainingType": "XmlIsValid__API.Controllers.ValidXmlController",
+    "Method": "ValidateNfe",
+    "RelativePath": "api/v1/ValidXml/nfe",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "XmlIsValid__API.Controllers.ValidXmlController",
+    "Method": "Upload",
+    "RelativePath": "api/v1/ValidXml/upload-schema",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "file",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      },
+      {
+        "Name": "version",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

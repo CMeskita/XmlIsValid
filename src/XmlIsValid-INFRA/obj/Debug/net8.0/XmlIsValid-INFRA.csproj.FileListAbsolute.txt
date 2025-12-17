@@ -1,0 +1,15 @@
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\bin\Debug\net8.0\XmlIsValid-INFRA.deps.json
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\bin\Debug\net8.0\XmlIsValid-INFRA.dll
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\bin\Debug\net8.0\XmlIsValid-INFRA.pdb
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\bin\Debug\net8.0\XmlIsValid-CORE.dll
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\bin\Debug\net8.0\XmlIsValid-CORE.pdb
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsValid-INFRA.csproj.AssemblyReference.cache
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsValid-INFRA.GeneratedMSBuildEditorConfig.editorconfig
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsValid-INFRA.AssemblyInfoInputs.cache
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsValid-INFRA.AssemblyInfo.cs
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsValid-INFRA.csproj.CoreCompileInputs.cache
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsVal.1CC50481.Up2Date
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsValid-INFRA.dll
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\refint\XmlIsValid-INFRA.dll
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\XmlIsValid-INFRA.pdb
+D:\DotNet\XmlIsValide\src\XmlIsValid-INFRA\obj\Debug\net8.0\ref\XmlIsValid-INFRA.dll
